@@ -12,6 +12,19 @@
 
 ---
 
+## Applied AI Systems Lab
+
+Reproducible work on consumer-GPU inference, coding-agent context, durable agents, retrieval, and GRPO/RLVR. [Lab Notes 1–4](https://sourald.com/notes/) · [Interactive Core AI Tools](https://sourald.com/tools/) · [Evidence Ledger](https://sourald.com/evidence/) · [RSS](https://sourald.com/feed.xml) · [Hugging Face benchmark dataset](https://huggingface.co/datasets/cuhawk17/core-ai-systems-benchmarks).
+
+- **[Lab Note 1: RTX 5080 offload and KV audit](https://sourald.com/notes/rtx5080-27b-offload-cliff-and-kv-audit/)** — Live `llama.cpp` sweep: `-62.0%` decode throughput after 8 layers spill to host RAM; `6.7×` more tokens re-evaluated per turn with `<think>` reinjection.
+- **[Lab Note 2: Coding-agent context waste](https://sourald.com/notes/coding-agent-context-waste-ctx-profiler/)** — `8,501,429` tokens across six shipped fixture logs; `56.84%` avoidable waste and `61.65%` fewer tokens under simulated compaction.
+- **[Lab Note 3: Agent chaos and hierarchical RAG](https://sourald.com/notes/agent-chaos-and-doc-hierarchy-rag/)** — `240` real `SIGKILL` trials: `160` naive, `80` uncoordinated, and `0` WAL-journal duplicate side effects; document-hierarchy Recall@5 `0.5208 → 1.0000`.
+- **[Lab Note 4: GRPO 16 GB and RLVR audit](https://sourald.com/notes/grpo-16gb-vram-ceilings-and-reward-gaming/)** — Analytical VRAM sweep: `21/30` RTX 5080 and `27/30` L4 configurations fit; CPU toy-policy KL finite in `24/24` runs; `5/9` adversarial verifier probes accepted.
+- **[`ctx-profiler` v0.1.1](https://github.com/cuhawk/ctx-profiler)** — `58` pytest in suite; `gemini-cli` parser and coding-agent token attribution.
+- **[`grpo-16gb`](https://github.com/cuhawk/grpo-16gb)** — `34` pytest in suite; analytical VRAM ceilings and deterministic RLVR reward-gaming audit.
+
+---
+
 ## Core Engineering Pillars (Aligned to AI Security & Agentic Systems)
 
 ### 1. AI Security, Compliance & Zero-Trust Policy Compilers
